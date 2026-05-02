@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio pessoal de Caroline Mafra — Estudante de Ciências da Computação, Curitiba/PR." />
+  <meta name="author" content="Caroline Mafra" />
+  <title>Caroline Mafra | Portfólio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ======================================================
+       BARRA DE NAVEGAÇÃO FIXA — visível em todas as seções
+       Os links usam âncoras (#id) para navegar sem recarregar
+       ====================================================== -->
+  <nav id="navbar" aria-label="Menu principal">
+    <div class="nav-container">
+
+      <!-- Logo / nome exibido no nav -->
+      <a href="#sobre" class="nav-logo">Caroline Mafra</a>
+
+      <!-- Links de navegação — âncoras para cada seção -->
+      <ul class="nav-links" id="nav-lista" role="list">
+        <li><a href="#sobre"    aria-label="Ir para Sobre mim">Sobre mim</a></li>
+        <li><a href="#formacao" aria-label="Ir para Formação">Formação</a></li>
+        <li><a href="#portfolio"aria-label="Ir para Portfólio">Portfólio</a></li>
+        <li><a href="#contato"  aria-label="Ir para Contato">Contato</a></li>
+      </ul>
+
+      <!-- Controles: botão de tema e hambúrguer (mobile) -->
+      <div class="nav-controles">
+
+        <!-- Botão de alternar tema claro/escuro — controlado pelo JS -->
+        <button id="btn-tema" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+          <span id="icone-tema">🌙</span>
+        </button>
+
+        <!-- Botão hambúrguer: exibido apenas em dispositivos móveis -->
+        <button id="btn-menu"
+                aria-label="Abrir menu de navegação"
+                aria-expanded="false"
+                aria-controls="nav-lista">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ======================================================
+       SEÇÃO 1 — SOBRE MIM  (#sobre)
+       Apresentação pessoal, localização e hobbies
+       ====================================================== -->
+  <section id="sobre" aria-label="Sobre mim">
+    <div class="container">
+      <div class="hero-conteudo">
+
+        <!-- Avatar / ícone representando a foto de perfil -->
+        <div class="hero-avatar" aria-hidden="true">👩‍💻</div>
+
+        <div class="hero-texto">
+          <!-- Nome em destaque com cor primária -->
+          <h1>Olá, sou <span>Caroline Mafra</span> 👋</h1>
+
+          <!-- Tagline: área de atuação / estudo -->
+          <p class="tagline">Estudante de Ciências da Computação · Curitiba, PR</p>
+
+          <!-- Bio pessoal -->
+          <p>
+            Apaixonada por tecnologia e pelo mundo da computação, estou em constante
+            aprendizado para construir soluções inovadoras. Atualmente curso
+            <strong>Ciências da Computação</strong> na Uninter e carrego na bagagem
+            uma formação em <strong>Administração</strong> que me dá uma visão
+            diferenciada entre negócios e tecnologia.
+          </p>
+
+          <!-- Lista de hobbies com ícones decorativos -->
+          <ul class="hobbies-lista" aria-label="Hobbies">
+            <li class="hobby-tag">📚 Leitura</li>
+            <li class="hobby-tag">🍳 Cozinhar</li>
+            <li class="hobby-tag">💻 Estudar</li>
+            <li class="hobby-tag">✈️ Viajar</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       SEÇÃO 2 — FORMAÇÃO  (#formacao)
+       Educação, idiomas e cursos
+       ====================================================== -->
+  <section id="formacao" aria-label="Formação acadêmica">
+    <div class="container">
+
+      <h2 class="titulo-secao">Formação</h2>
+
+      <!-- Cards de formação educacional -->
+      <div class="formacao-grid">
+
+        <!-- Card: Curso em andamento -->
+        <article class="card-formacao" aria-label="Graduação em Ciências da Computação">
+          <div class="icone" aria-hidden="true">🎓</div>
+          <h3>Ciências da Computação</h3>
+          <p class="instituicao">Centro Universitário Internacional — UNINTER</p>
+          <p>Graduação com foco em algoritmos, estruturas de dados, programação
+             web, inteligência artificial e sistemas de informação.</p>
+          <!-- Badge indicando que o curso está em andamento -->
+          <span class="badge badge-andamento">Em andamento</span>
+        </article>
+
+        <!-- Card: Formação concluída -->
+        <article class="card-formacao" aria-label="Graduação em Administração">
+          <div class="icone" aria-hidden="true">📊</div>
+          <h3>Administração</h3>
+          <p class="instituicao">Universidade do Oeste de Santa Catarina — UNOESC</p>
+          <p>Formação em gestão empresarial, finanças, marketing e recursos humanos,
+             com visão estratégica de negócios.</p>
+          <!-- Badge indicando que o curso foi concluído -->
+          <span class="badge badge-concluido">Concluída</span>
+        </article>
+
+      </div>
+
+      <!-- Subseção: Idiomas -->
+      <p class="idiomas-titulo">Idiomas</p>
+      <div class="idiomas-grid" role="list" aria-label="Idiomas">
+
+        <div class="card-idioma" role="listitem">
+          <span class="lingua">Português</span>
+          <span class="nivel">Nativo</span>
+        </div>
+
+        <div class="card-idioma" role="listitem">
+          <span class="lingua">Inglês</span>
+          <span class="nivel">Básico</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       SEÇÃO 3 — PORTFÓLIO  (#portfolio)
+       Projetos realizados com links para o GitHub
+       ====================================================== -->
+  <section id="portfolio" aria-label="Portfólio de projetos">
+    <div class="container">
+
+      <h2 class="titulo-secao">Portfólio</h2>
+
+      <!-- Grade de projetos -->
+      <div class="portfolio-grid">
+
+        <!-- Card: Projeto 1 — Chat com IA no Telegram -->
+        <article class="card-projeto" aria-label="Projeto: Chat com IA no Telegram">
+          <div class="icone-projeto" aria-hidden="true">🤖</div>
+          <h3>Chat com IA no Telegram</h3>
+          <p>
+            Bot desenvolvido para o Telegram que integra inteligência artificial
+            para responder perguntas e interagir com usuários de forma automática
+            e inteligente.
+          </p>
+          <!-- Tags de tecnologias utilizadas -->
+          <div class="projeto-tags" aria-label="Tecnologias">
+            <span class="projeto-tag">Python</span>
+            <span class="projeto-tag">Telegram API</span>
+            <span class="projeto-tag">IA</span>
+          </div>
+        </article>
+
+        <!-- Card: Projeto 2 — Website de Portfólio -->
+        <article class="card-projeto" aria-label="Projeto: Website de Portfólio">
+          <div class="icone-projeto" aria-hidden="true">🌐</div>
+          <h3>Website de Portfólio</h3>
+          <p>
+            Site pessoal desenvolvido com HTML5, CSS3 e JavaScript puro,
+            sem uso de frameworks, com design responsivo, tema claro/escuro
+            e navegação por âncoras.
+          </p>
+          <!-- Tags de tecnologias utilizadas -->
+          <div class="projeto-tags" aria-label="Tecnologias">
+            <span class="projeto-tag">HTML5</span>
+            <span class="projeto-tag">CSS3</span>
+            <span class="projeto-tag">JavaScript</span>
+          </div>
+          <!-- Link para o repositório no GitHub -->
+          <a href="https://github.com/CAMafra"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn-projeto"
+             aria-label="Ver projeto de Portfólio no GitHub">
+            🔗 Ver no GitHub
+          </a>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       SEÇÃO 4 — CONTATO  (#contato)
+       Formulário com validação JS e informações de contato
+       ====================================================== -->
+  <section id="contato" aria-label="Entre em contato">
+    <div class="container">
+
+      <h2 class="titulo-secao">Contato</h2>
+
+      <div class="contato-wrapper">
+
+        <!-- Coluna esquerda: informações de contato -->
+        <div class="contato-info">
+          <h3>Vamos conversar? 💬</h3>
+          <p>
+            Estou aberta a oportunidades, projetos e trocas de conhecimento.
+            Preencha o formulário ao lado ou entre em contato diretamente pelos
+            canais abaixo.
+          </p>
+
+          <!-- E-mail -->
+          <div class="contato-item">
+            <span class="contato-icone" aria-hidden="true">📧</span>
+            <a href="mailto:karolmafra@gmail.com" aria-label="Enviar e-mail para karolmafra@gmail.com">
+              karolmafra@gmail.com
+            </a>
+          </div>
+
+          <!-- GitHub -->
+          <div class="contato-item">
+            <span class="contato-icone" aria-hidden="true">💻</span>
+            <a href="https://github.com/CAMafra"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Perfil no GitHub: CAMafra">
+              github.com/CAMafra
+            </a>
+          </div>
+
+          <!-- Localização -->
+          <div class="contato-item">
+            <span class="contato-icone" aria-hidden="true">📍</span>
+            <span>Curitiba, PR — Brasil</span>
+          </div>
+
+        </div>
+
+        <!-- Coluna direita: formulário de contato -->
+        <!--
+          Validação feita inteiramente em JavaScript (main.js):
+          - Campos obrigatórios: nome, e-mail, mensagem
+          - Formato de e-mail validado com regex
+          - Após envio: modal de confirmação + campos limpos
+        -->
+        <form id="form-contato" novalidate aria-label="Formulário de contato">
+
+          <!-- Campo: Nome -->
+          <div class="campo-grupo">
+            <label for="nome">Nome *</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Seu nome completo"
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="erro-nome"
+            />
+            <!-- Mensagem de erro exibida pelo JS -->
+            <span id="erro-nome" class="erro" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Campo: E-mail -->
+          <div class="campo-grupo">
+            <label for="email">E-mail *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="seu@email.com"
+              autocomplete="email"
+              aria-required="true"
+              aria-describedby="erro-email"
+            />
+            <!-- Mensagem de erro exibida pelo JS -->
+            <span id="erro-email" class="erro" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Campo: Mensagem -->
+          <div class="campo-grupo">
+            <label for="mensagem">Mensagem *</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              placeholder="Escreva sua mensagem aqui..."
+              aria-required="true"
+              aria-describedby="erro-mensagem"
+            ></textarea>
+            <!-- Mensagem de erro exibida pelo JS -->
+            <span id="erro-mensagem" class="erro" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Botão de enviar: JS intercepta o submit para validar -->
+          <button type="submit" id="btn-enviar">Enviar mensagem ✉️</button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       MODAL DE CONFIRMAÇÃO DE ENVIO
+       Exibido pelo JS após validação bem-sucedida do formulário.
+       Classe "visivel" é adicionada/removida pelo JavaScript.
+       ====================================================== -->
+  <div id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" aria-describedby="modal-desc">
+    <div class="modal-caixa">
+      <!-- Ícone de sucesso -->
+      <div class="modal-icone" aria-hidden="true">✅</div>
+      <!-- Título do modal -->
+      <h2 id="modal-titulo">Mensagem enviada com sucesso!</h2>
+      <!-- Descrição -->
+      <p id="modal-desc">
+        Obrigada pelo contato, <strong>Caroline</strong>! Em breve retornarei sua mensagem.
+      </p>
+      <!-- Botão de fechar o modal -->
+      <button id="btn-fechar-modal" aria-label="Fechar modal">OK</button>
+    </div>
+  </div>
+
+
+  <!-- ======================================================
+       RODAPÉ
+       ====================================================== -->
+  <footer>
+    <p>
+      Desenvolvido por
+      <a href="https://github.com/CAMafra" target="_blank" rel="noopener noreferrer">
+        Caroline Mafra
+      </a>
+      &copy; 2026 · HTML5, CSS3 &amp; JavaScript
+    </p>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
